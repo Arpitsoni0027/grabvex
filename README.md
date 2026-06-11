@@ -145,7 +145,6 @@ This repo is for transparency, roadmap and feedback — not the source. Grabvex 
 | 📝 **Blog** | [grabvex.com/blog](https://grabvex.com/blog/) |
 | 📖 **About** | [grabvex.com/about.html](https://grabvex.com/about.html) |
 | 🔒 **Privacy** | [grabvex.com/privacy.html](https://grabvex.com/privacy.html) |
-| 📧 **Email** | hello@grabvex.com |
 
 ---
 
