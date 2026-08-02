@@ -408,9 +408,13 @@ This repo is for transparency, documentation, roadmap tracking and feedback — 
 | 🔒 **Privacy** | [grabvex.com/privacy](https://grabvex.com/privacy.html) |
 | 📜 **Terms** | [grabvex.com/terms](https://grabvex.com/terms.html) |
 | 📸 **Instagram** | [@grabvex](https://www.instagram.com/grabvex/) |
-| 🐦 **X (Twitter)** | [@grabvex](https://x.com/grabvex) |
+| 🎵 **TikTok** | [@grabvex](https://www.tiktok.com/@grabvex) |
 | ▶️ **YouTube** | [@GrabVex](https://www.youtube.com/@GrabVex) |
-| 📌 **Pinterest** | [grabvex](https://www.pinterest.com/grabvex/) |
+| 🐦 **X (Twitter)** | [@grabvex](https://x.com/grabvex) |
+| 📌 **Pinterest** | [@grabvex](https://www.pinterest.com/grabvex/) |
+| 🧵 **Threads** | [@grabvex](https://www.threads.net/@grabvex) |
+| 💼 **LinkedIn** | [@grabvex](https://www.linkedin.com/company/grabvex) |
+
 
 ---
 
