@@ -15,7 +15,7 @@ Paste a link → get the original file in full quality. Nothing stored. Nothing 
 ![No Watermark](https://img.shields.io/badge/Watermark-None-E60023?style=flat-square)
 ![No Signup](https://img.shields.io/badge/Signup-Not_Required-2979FF?style=flat-square)
 ![Platforms](https://img.shields.io/badge/Platforms-9-ff6600?style=flat-square)
-![Tools](https://img.shields.io/badge/Tools-30+-8B5CF6?style=flat-square)
+![Tools](https://img.shields.io/badge/Tools-29-8B5CF6?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Live-1fa463?style=flat-square)
 
 </div>
@@ -30,7 +30,7 @@ Five fake "Download" buttons that open casinos. Countdown timers for no reason. 
 
 By the time you find the real button, you've forgotten what you came for.
 
-**Grabvex is the version I actually wanted.** One field. One button. The original file. It now supports **9 platforms and 30+ dedicated tools** — each one built to do one thing cleanly.
+**Grabvex is the version I actually wanted.** One field. One button. The original file. It now supports **9 platforms and 29 dedicated tools** — each one built to do one thing cleanly.
 
 [**→ Start downloading at grabvex.com**](https://grabvex.com)
 
@@ -50,7 +50,7 @@ By the time you find the real button, you've forgotten what you came for.
 | **Reddit** | 1 tool | Videos with sound |
 | **LinkedIn** | 1 tool | Videos |
 
-**Total: 9 platforms · 30+ tools · All free · No watermark**
+**Total: 9 platforms · 29 tools · All free · No watermark**
 
 ---
 
@@ -62,7 +62,7 @@ Grabvex has three dedicated Pinterest tools that save pins, images and animated 
 
 Save any Pinterest video pin to your device in full quality. Paste the pin link, hit download, and get the original MP4 — no watermark, no quality loss, no signup. Works with video pins from any public board or feed.
 
-→ **[Download Pinterest videos free](https://grabvex.com/pinterest-video-downloader)** · [All Pinterest tools](https://grabvex.com/pinterest-video-downloader) · [How to download Pinterest videos](https://grabvex.com/blog/download-pinterest-videos)
+→ **[Download Pinterest videos free](https://grabvex.com/pinterest-video-downloader)** · [All Pinterest tools](https://grabvex.com/pinterest-video-downloader) · [How to download Pinterest videos](https://grabvex.com/blog/download-pinterest-videos.html)
 
 ### [Pinterest image downloader](https://grabvex.com/pinterest-image-downloader)
 
@@ -282,11 +282,11 @@ Download any public LinkedIn video as an HD MP4 file. Works with videos from Lin
 
 In-depth guides on downloading media from every supported platform:
 
-- 📌 **[How to download Pinterest videos](https://grabvex.com/blog/download-pinterest-videos)** — Step-by-step guide to saving Pinterest video pins, images and GIFs on any device.
-- 🧵 **[How to save Threads videos](https://grabvex.com/blog/save-threads-videos)** — Complete guide to downloading videos, photos and carousels from Threads.
-- 🚫 **[Best video downloaders without watermark](https://grabvex.com/blog/no-watermark-downloaders)** — Comparison of no-watermark video downloaders and why most sites add watermarks.
+- 📌 **[How to download Pinterest videos](https://grabvex.com/blog/download-pinterest-videos.html)** — Step-by-step guide to saving Pinterest video pins, images and GIFs on any device.
+- 🧵 **[How to save Threads videos](https://grabvex.com/blog/save-threads-videos.html)** — Complete guide to downloading videos, photos and carousels from Threads.
+- 🚫 **[Best video downloaders without watermark](https://grabvex.com/blog/no-watermark-downloaders.html)** — Comparison of no-watermark video downloaders and why most sites add watermarks.
 
-→ [**Read all guides on the Grabvex blog**](https://grabvex.com/blog/)
+→ [**Read all guides on the Grabvex blog**](https://grabvex.com/blog)
 
 ---
 
@@ -354,7 +354,7 @@ No. Grabvex fetches the original file directly from the platform's CDN. The vide
 
 <details>
 <summary><b>Do you store my links or downloads?</b></summary><br>
-No. The link is used to locate your file and then discarded immediately. There's no download history, no log, no record of what you saved. <a href="https://grabvex.com/privacy.html">Read the full privacy policy</a>.
+No. The link is used to locate your file and then discarded immediately. There's no download history, no log, no record of what you saved. <a href="https://grabvex.com/privacy">Read the full privacy policy</a>.
 </details>
 
 <details>
@@ -374,12 +374,12 @@ Grabvex gives you the original quality the creator uploaded — often 1080p Full
 
 <details>
 <summary><b>Is downloading legal?</b></summary><br>
-Saving public media for personal use is generally fine. Using someone else's work commercially without permission isn't. The tool hands you a file — what happens next is on you. Always respect the original creator's rights. <a href="https://grabvex.com/terms.html">Full terms here</a>.
+Saving public media for personal use is generally fine. Using someone else's work commercially without permission isn't. The tool hands you a file — what happens next is on you. Always respect the original creator's rights. <a href="https://grabvex.com/terms">Full terms here</a>.
 </details>
 
 <details>
 <summary><b>How is Grabvex different from SnapInsta, SSSTikTok or Y2mate?</b></summary><br>
-No ads, no fake download buttons, no countdown timers, no popups, no watermarks added, no software to install. Each platform and content type has its own dedicated tool instead of one catch-all that half-works. <a href="https://grabvex.com/about.html">Read more about Grabvex</a>.
+No ads, no fake download buttons, no countdown timers, no popups, no watermarks added, no software to install. Each platform and content type has its own dedicated tool instead of one catch-all that half-works. <a href="https://grabvex.com/about">Read more about Grabvex</a>.
 </details>
 
 <details>
@@ -403,10 +403,10 @@ This repo is for transparency, documentation, roadmap tracking and feedback — 
 | | |
 |---|---|
 | 🌐 **Website** | [grabvex.com](https://grabvex.com) |
-| 📝 **Blog** | [grabvex.com/blog](https://grabvex.com/blog/) |
-| 📖 **About** | [grabvex.com/about](https://grabvex.com/about.html) |
-| 🔒 **Privacy** | [grabvex.com/privacy](https://grabvex.com/privacy.html) |
-| 📜 **Terms** | [grabvex.com/terms](https://grabvex.com/terms.html) |
+| 📝 **Blog** | [grabvex.com/blog](https://grabvex.com/blog) |
+| 📖 **About** | [grabvex.com/about](https://grabvex.com/about) |
+| 🔒 **Privacy** | [grabvex.com/privacy](https://grabvex.com/privacy) |
+| 📜 **Terms** | [grabvex.com/terms](https://grabvex.com/terms) |
 | 📸 **Instagram** | [@grabvex](https://www.instagram.com/grabvex/) |
 | 🎵 **TikTok** | [@grabvex](https://www.tiktok.com/@grabvex) |
 | ▶️ **YouTube** | [@GrabVex](https://www.youtube.com/@GrabVex) |
